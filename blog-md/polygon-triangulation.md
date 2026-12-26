@@ -92,7 +92,7 @@ Taking into consideration out previous illustration, we can find that the point 
 
 However, the side that the point sits on is dependent on the order of the subtractions when we formed the edge vectors. That's why I said it's important for them to be consistent.
 
-if the edge vector was __CB__ instead of __BC__, the sign of the cross product would be inverted, and the point would sit on the "right" side of the edge.
+If the edge vector was __CB__ instead of __BC__, the sign of the cross product would be inverted, and the point would sit on the "right" side of the edge.
 
 ### Forming a triangle
 
